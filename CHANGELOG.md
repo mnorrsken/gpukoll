@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## v0.4.4
+
+### Changed
+- **Dependencies** — newer `golang` builder image and `distroless/static:nonroot` base image digests, `actions/setup-go` v7.0.0 → v7.1.0, `azure/setup-helm` v5.0.1 → v5.1.0.
+
 ## v0.4.3
 
 ### Changed
