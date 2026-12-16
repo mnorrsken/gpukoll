@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## v0.4.5
+
+### Changed
+- **Dependencies** — newer `golang` builder image digest (Go 1.27.5), fixing standard library vulnerabilities GO-2026-7052, GO-2026-7051, GO-2026-7049 and GO-2026-7038 in `net/http` and `encoding/json`.
+- **CI** — `actions/setup-go` now uses `check-latest: true` in the CI and release workflows, so the newest Go 1.27.x is installed instead of the older one cached on the runner.
+
 ## v0.4.4
 
 ### Changed
