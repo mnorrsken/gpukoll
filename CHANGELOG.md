@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## v0.4.6
+
+### Changed
+- **Dependencies** — newer `golang` builder image digest.
+
 ## v0.4.5
 
 ### Changed
